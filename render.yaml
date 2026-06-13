@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: xdubbing-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        value: "6857570089"
+      - key: PREMIUM_CHANNEL_ID
+        value: "-1003897588293"
